@@ -44,11 +44,12 @@ android {
 }
 
 dependencies {
-    implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
-    // kotlin-stdlib مضمّن تلقائياً من Kotlin Gradle Plugin
+
+    // Media3 Video Engine
+    implementation("androidx.media3:media3-exoplayer:1.11.1")
+    implementation("androidx.media3:media3-ui:1.11.1")
+    implementation("androidx.media3:media3-transformer:1.11.1")
+    implementation("androidx.media3:media3-effect:1.11.1")
+    implementation("androidx.media3:media3-common:1.11.1")
+
 }
-implementation("androidx.media3:media3-exoplayer:1.11.1")
-implementation("androidx.media3:media3-ui:1.11.1")
-implementation("androidx.media3:media3-transformer:1.11.1")
-implementation("androidx.media3:media3-effect:1.11.1")
-implementation("androidx.media3:media3-common:1.11.1")
